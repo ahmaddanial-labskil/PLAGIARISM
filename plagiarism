@@ -1,0 +1,235 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+      linear-gradient(rgba(20,12,8,.78),rgba(20,12,8,.88)),
+      url("https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=2000&q=85")
+      center/cover fixed;
+    color: #eadbb8;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+}
+
+header {
+    background: rgba(35,15,12,.95);
+    border-bottom: 3px solid #c5a04b;
+    padding: 20px;
+    text-align: center;
+}
+
+header h2 {
+    color: #d7b45a;
+    letter-spacing: 5px;
+    font-size: 20px;
+}
+
+header p {
+    color: #c9b99a;
+    font: 11px Arial;
+    margin-top: 8px;
+    letter-spacing: 3px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+.book {
+    background:
+      linear-gradient(rgba(42,28,20,.94),rgba(42,28,20,.97)),
+      url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80");
+    background-size: cover;
+    border: 4px double #c5a04b;
+    min-height: 570px;
+    padding: 45px;
+    box-shadow: 0 0 35px #000;
+    position: relative;
+}
+
+.cover {
+    min-height: 470px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid #94733b;
+    padding: 15px;
+}
+
+.stamp {
+    display: inline-block;
+    border: 2px solid #c5a04b;
+    color: #e4c477;
+    padding: 10px 18px;
+    transform: rotate(-5deg);
+    font: bold 13px Arial;
+    letter-spacing: 3px;
+    margin: 20px auto;
+}
+
+.cover h1 {
+    color: #f0dfb6;
+    font: bold 46px Georgia,serif;
+    letter-spacing: 4px;
+    line-height: 1.3;
+    margin: 20px 0;
+    text-shadow: 3px 3px 8px #000;
+}
+
+.cover h1 span {
+    color: #d7ad52;
+}
+
+.subtitle {
+    color: #d8c29b;
+    letter-spacing: 3px;
+    font: 12px Arial;
+}
+
+.author {
+    margin-top: 65px;
+    color: #e6c77f;
+    letter-spacing: 3px;
+    font: 13px Arial;
+}
+
+h2.title {
+    color: #dfb95e;
+    font: bold 27px Georgia,serif;
+    border-bottom: 2px solid #9c783c;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #e4c77e;
+    margin: 22px 0 10px;
+    font-size: 19px;
+}
+
+p {
+    color: #e0d2b6;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+ul {
+    margin: 15px 0 20px 25px;
+    color: #dfd0ad;
+    line-height: 2;
+}
+
+.highlight {
+    background: rgba(105,35,25,.35);
+    border-left: 4px solid #d4ad56;
+    padding: 17px;
+    margin: 22px 0;
+    color: #f0dfb6;
+    line-height: 1.8;
+}
+
+.label {
+    color: #d8b45c;
+    font: bold 11px Arial;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.quote {
+    font-style: italic;
+    color: #e9d5a7;
+    border-left: 2px solid #d3ad59;
+    padding-left: 20px;
+    margin: 25px 0;
+    line-height: 1.8;
+}
+
+.footer {
+    border-top: 1px solid #92723e;
+    margin-top: 35px;
+    padding-top: 15px;
+    color: #bba475;
+    font: 11px Arial;
+    letter-spacing: 2px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+button {
+    background: #76251c;
+    border: 1px solid #d0ad5b;
+    color: #f4dfad;
+    padding: 13px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background: #a43c28;
+}
+
+button:disabled {
+    background: #44352a;
+    color: #998b72;
+    cursor: not-allowed;
+}
+
+#pageNumber {
+    color: #e3c987;
+    font: 13px Arial;
+}
+
+.progress {
+    height: 4px;
+    background: #51402d;
+    margin-top: 20px;
+}
+
+#progressBar {
+    width: 10%;
+    height: 100%;
+    background: #d4ad56;
+    transition: .3s;
+}
+
+@media(max-width:600px) {
+    .container {
+        margin: 10px auto;
+        padding: 8px;
+    }
+
+    .book {
+        padding: 20px;
+        min-height: 570px;
+    }
+
+    .cover h1 {
+        font-size: 34px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    h2.title {
+        font-size: 23px;
+    }
+}
